@@ -55,8 +55,8 @@
   <a href="https://www.tiktok.com/@janya_kawaii?_r=1&_t=ZS-98SWP7HWriS">
     <img src="https://img.shields.io/badge/Tiktok-black?style=for-the-badge&logo=Tiktok&logoColor=pink" alt="Tiktok Badge"/>
   </a>
-  <a href="[https://www.twitch.tv/janya_kawaii])">
-    <img src="https://img.shields.io/badge/twitch-pink?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch Badge"/>
+  <a href="https://www.twitch.tv/janya_kawaii">
+    <img src="https://img.shields.io/badge/Twitch-pink?style=for-the-badge&logo=Twitch&logoColor=white" alt="Twitch Badge"/>
   </a>
 </div>
 <img src="https://komarev.com/ghpvc/?username=Janya-0&style=flat-square&color=ff69b4" alt=""/>
