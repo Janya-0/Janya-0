@@ -135,7 +135,7 @@ Classmates, Stranger by the Shore, Sk8 the Infinity, Zone 6, Homeless, Unloved, 
 
 anime:
 
-Evangelion, Death Note, Wind Breaker, Hetalia, The Millionaire Detective - Balance: UNLIMITED, Code Geass, Ouran High School Host Club, There is no cure for my brother, xxxHOLiC, Goodbye, Mr. Despair, The Charms of Fishing, Magical Girl, The Case Study of Vanitas, Overserk, Black Butler, Seraph of the End, Orange Toxin, The Great of the Howling Dogs (Bungo Stray Dogs), Chainsaw Man, Scott Pilgrim
+Evangelion, Death Note, Wind Breaker, Hetalia, The Millionaire Detective - Balance: UNLIMITED, Code Geass, Ouran High School Host Club, There is no cure for my brother, xxxHOLiC, Goodbye, Mr. Despair, The Charms of Fishing, Magical Girl, The Case Study of Vanitas, Overserk, Black Butler, Seraph of the End, Orange Toxin, The Great of the Howling Dogs (Bungo Stray Dogs), Chainsaw Man, Scott Pilgrim, organ genocide, harmony, Empire of Dead
 
 comics/manhwa/mangas:
 
