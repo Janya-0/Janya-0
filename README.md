@@ -159,7 +159,6 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/1fabcf61-37bb-41f3-9ca9-ea4317c12c0f" />
 
 
-" />
 
 # try me
 
