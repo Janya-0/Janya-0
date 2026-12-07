@@ -203,7 +203,8 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     <td width="55%" valign="top">
       
       <!-- Большая аниме картинка на всю ширину колонки -->
-      <img src="ССЫЛКА_НА_БОЛЬШУЮ_КАРТИНКУ" width="100%" />
+      <img src="<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/d80aba47-4c9c-4cdb-a28a-17c7662b26ac" />
+" width="100%" />
       
     </td>
   </tr>
