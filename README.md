@@ -169,7 +169,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     <td width="45%" align="center" valign="top">
       
       <!-- Маленькие картинки сверху -->
-      <img src="https://i.pinimg.com/originals/3f/1d/b5/3f1db54a871abff8e2cab314e1d75741.gif" width="60" />
+      <img src="DAMSEL IN DISTRESS • 𝐲𝐚𝐧𝐝𝐞𝐫𝐞 𝐤𝐧𝐲 𝐱 𝐫𝐞𝐚𝐝𝐞𝐫 - seven.gif" width="60" />
       <img src="ССЫЛКА_НА_КАРТИНКУ_2" width="60" />
       <img src="ССЫЛКА_НА_КАРТИНКУ_3" width="60" />
       <br><br>
