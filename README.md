@@ -162,15 +162,17 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 # try me
 
-<table border="0">
-  <tr>
-    <td valign="top">
-      <p>me and my bf niki!!.</p>
-    </td>
-    <td valign="top">
-      <img src="https://github.com/user-attachments/assets/19c89959-95c7-41b4-a0f9-129fc9c778de" />
- />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table border="0">
+    <tr>
+      <td valign="middle" align="center" width="40%">
+        <h2>me and my bf nikil..</h2>
+        <p><i>~ forever in love ~</i></p>
+      </td>
+      <td valign="middle" width="60%">
+        <img src="https://github.com/user-attachments/assets/30588447-ffaa-4340-bf36-abcd3627dcfc" />" width="100%" style="border-radius: 10px;" />
+      </td>
+    </tr>
+  </table>
+</div>
    
