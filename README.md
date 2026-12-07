@@ -165,7 +165,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <table>
   <tr>
     <td valign="top">
-      <h2>Привет!</h2>
+      <h2>страна под куполом!</h2>
       <p>Здесь пиши свой текст.</p>
       <p>Можно писать просто так, без сложного кода.</p>
     </td>
