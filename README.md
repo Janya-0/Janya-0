@@ -167,8 +167,8 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <tr>
     <td valign="top">
       <h2>Привет!</h2>
-      <p>Здесь пиши свой текст.</p>
-      <p>Можно писать просто так, без сложного кода.</p>
+      <p> страна под куполом </p>
+      <p>Можно исать просто так, без сложного кода.</p>
     </td>
     <td valign="top">
       <img src="ССЫЛКА_НА_ТВОЮ_КАРТИНКУ" width="300" />
