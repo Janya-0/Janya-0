@@ -163,6 +163,21 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 # try me
 
 
-
+<table border="0">
+  <tr>
+    <td width="60%" valign="top">
+      <h1>Привет, я Ваше Имя 👋</h1>
+      <p>Краткая информация о себе.</p>
+      <ul>
+        <li>🔭 Сейчас работаю над ...</li>
+        <li>🌱 Изучаю ...</li>
+        <li>💬 Спросите меня о ...</li>
+      </ul>
+    </td>
+    <td width="40%" valign="top">
+      <img src="ССЫЛКА_НА_ФОТО" alt="Мое фото" width="100%" />
+    </td>
+  </tr>
+</table>
 
 
