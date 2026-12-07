@@ -162,13 +162,14 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 # try me
 
-<img align="right" width="50%" src="https://github.com/user-attachments/assets/45871096-4b05-45af-93bf-37ef93e2fc4f" style="border-radius: 15px; margin-left: 20px;" />
+<div align="center">
+  <img align="right" width="45%" src="https://github.com/user-attachments/assets/85df30b8-60db-4f33-a9f3-07750d9a16a9" style="border-radius: 15px; margin-left: 30px; margin-bottom: 20px;" />
 
-### me and my bf niki!!!!
-*~ forever in love ~*
-
-я очень обожаю своего мальчика, он хорошенький бублик
-
-он никогда не поймет моей глубочайшей любви к нему
-я надеюсь что судьба свела нас не просто так и мы
-навсегда связанны красной нитью судьбы
+  <h3>me and my bf niki!!!!</h3>
+  <p><i>~* forever in love ~*</i></p>
+  
+  <br>
+  
+  <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
+  <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
+</div>
