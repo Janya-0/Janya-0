@@ -167,8 +167,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <tr>
     <td valign="top">
       <h2 страна под куполом!</h2>
-      <p> страна под куполом </p>
-      <p>Можно исать просто так, без сложного кода.</p>
+      <p>  </p> 
     </td>
     <td valign="top">
       <img src="ССЫЛКА_НА_ТВОЮ_КАРТИНКУ" width="300" />
