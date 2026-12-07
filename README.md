@@ -163,16 +163,15 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 # try me
 
 <div align="center">
-  <table border="0">
+  <table border="0" cellspacing="0" cellpadding="20">
     <tr>
       <td valign="middle" align="center" width="40%">
-        <h2>me and my bf niki!!!..</h2>
+        <h3>me and my bf niki!!!!</h3>
         <p><i>~ forever in love ~</i></p>
       </td>
       <td valign="middle" width="60%">
-        <img src="https://github.com/user-attachments/assets/30588447-ffaa-4340-bf36-abcd3627dcfc" width="100%" style="border-radius: 10px;" />
+        <img src="https://github.com/user-attachments/assets/72f58074-4d1c-488a-95a4-7c87c35e4062" width="100%" style="border-radius: 15px;" />
       </td>
     </tr>
   </table>
 </div>
-   
