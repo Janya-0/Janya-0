@@ -166,7 +166,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <table border="0">
     <tr>
       <td valign="middle" align="center" width="40%">
-        <h2>me and my bf nikil..</h2>
+        <h2>me and my bf niki!!!..</h2>
         <p><i>~ forever in love ~</i></p>
       </td>
       <td valign="middle" width="60%">
