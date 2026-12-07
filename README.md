@@ -163,7 +163,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 # try me
 
 <div align="center">
-  <img align="right" width="45%" src="https://github.com/user-attachments/assets/85df30b8-60db-4f33-a9f3-07750d9a16a9" style="border-radius: 15px; margin-left: 30px; margin-bottom: 20px;" />
+  <img align="right" width="45%" src="https://github.com/user-attachments/assets/7d34e1bd-3b96-4ae0-b28d-0cd6eab5eb6e" style="border-radius: 15px; margin-left: 30px; margin-bottom: 20px;" />
 
   <h3>me and my bf niki!!!!</h3>
   <p><i>~* forever in love ~*</i></p>
@@ -172,4 +172,10 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   
   <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
   <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
+  
+  <br><br> <!-- Отступ, чтобы картинка не прилипала к тексту -->
+
+  <!-- ВОТ ЗДЕСЬ ТВОЯ НОВАЯ КАРТИНКА -->
+  <img src="ССЫЛКА_НА_НОВУЮ_КАРТИНКУ" width="60%" style="border-radius: 15px;" />
+
 </div>
