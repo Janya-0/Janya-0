@@ -165,7 +165,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <table border="0">
   <tr>
     <td valign="top">
-      <p>Пиши здесь что угодно.</p>
+      <p>me and my bf niki!!.</p>
     </td>
     <td valign="top">
       <img src="ССЫЛКА_НА_ФОТО" width="300" />
