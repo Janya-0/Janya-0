@@ -163,50 +163,15 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 # try me
 
 
-<table border="0">
+<table>
   <tr>
-    <!-- ЛЕВАЯ КОЛОНКА (45% ширины) -->
-    <td width="45%" align="center" valign="top">
-      
-      <!-- Маленькие картинки сверху -->
-      <img src="DAMSEL IN DISTRESS • 𝐲𝐚𝐧𝐝𝐞𝐫𝐞 𝐤𝐧𝐲 𝐱 𝐫𝐞𝐚𝐝𝐞𝐫 - seven.gif" width="60" />
-      <img src="ССЫЛКА_НА_КАРТИНКУ_2" width="60" />
-      <img src="ССЫЛКА_НА_КАРТИНКУ_3" width="60" />
-      <br><br>
-      
-      <!-- Текст с квадратиками -->
-      <p>□□□□ □ □□□□ . -33</p>
-      <p><b>Aventurine fan</b> ♡ <b>landmine</b> // □ □</p>
-      
-      <!-- Стикер с текстом -->
-      <img src="ССЫЛКА_НА_СТИКЕР" width="200" />
-      <br><br>
-      
-      <!-- Стихотворение по центру -->
-      <div align="center">
-        разбери меня на части<br>
-        сердце, легкие, глаза<br>
-        пусть все будет в твоей власти<br>
-        в твоей власти буду я □ □
-      </div>
-      <br><br>
-      
-      <!-- Картинка с ножами -->
-      <img src="ССЫЛКА_НА_НОЖИ" width="150" />
-      <br><br>
-      
-      <p>MY ART BTW ←</p>
-      
+    <td valign="top">
+      <h2>Привет!</h2>
+      <p>Здесь пиши свой текст.</p>
+      <p>Можно писать просто так, без сложного кода.</p>
     </td>
-
-    <!-- ПРАВАЯ КОЛОНКА (55% ширины) -->
-    <td width="55%" valign="top">
-      
-      <!-- Большая аниме картинка на всю ширину колонки -->
-      <img src="" width="100%" />
-      
+    <td valign="top">
+      <img src="ССЫЛКА_НА_ТВОЮ_КАРТИНКУ" width="300" />
     </td>
   </tr>
 </table>
-
-
