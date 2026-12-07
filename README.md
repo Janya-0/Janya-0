@@ -170,7 +170,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
         <p><i>~ forever in love ~</i></p>
       </td>
       <td valign="middle" width="60%">
-        <img src="https://github.com/user-attachments/assets/30588447-ffaa-4340-bf36-abcd3627dcfc" />" width="100%" style="border-radius: 10px;" />
+        <img src="https://github.com/user-attachments/assets/30588447-ffaa-4340-bf36-abcd3627dcfc" width="100%" style="border-radius: 10px;" />
       </td>
     </tr>
   </table>
