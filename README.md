@@ -108,8 +108,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
      
      <tr>
     <!-- ПРАВАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <b><span style="color: #FFD700;">Мои фандомы</span></b>
+  <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы">
       
       <br><br>
       
