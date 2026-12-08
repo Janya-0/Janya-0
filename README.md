@@ -191,3 +191,18 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     </td>
   </tr>
 </table>
+<p align="center">
+  <img src="https://img.shields.io/badge/no_dni_/_If_you_don’t_like_something_block_it-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="no dni">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/I_am_a_very_sociable_and_cheerful_person_u_will_not_get_bored_with_me!-FFFACD?style=for-the-badge&labelColor=FFFFFF&color=FFFACD" alt="sociable">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/I_have_a_suspicion_of_adhd_and_bpd_(it_doesn't_bother_me_in_any_way!).-C1FFC1?style=for-the-badge&labelColor=FFFFFF&color=C1FFC1" alt="adhd">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/I_don't_like_aggressive_and_very_angry_people_((sorry_i'm_not_comfortable_with_u-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="angry">
+</p>
