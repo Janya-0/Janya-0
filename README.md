@@ -98,7 +98,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 </p>
 
 <p align="center">
-  <b>МОИ ФАНДОМЫ</b>
+  <b>my fandom</b>
 </p>
 
 <details>
