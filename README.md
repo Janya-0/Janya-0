@@ -172,3 +172,19 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <img src="https://github.com/user-attachments/assets/5aeb7766-b849-4a32-b418-34c712b00f21" width="35%" style="border-radius: 15px;" />
 
 </div>
+
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="ВАША_ССЫЛКА_НА_КАРТИНКУ.png" width="100%" alt="Art">
+    </td>
+    <td width="50%" valign="top">
+      <h3>me and my bf niki!!!!</h3>
+      <p><em>~* forever in love *~</em></p>
+      <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
+      <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
+    </td>
+  </tr>
+</table>
