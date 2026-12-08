@@ -1,4 +1,4 @@
-<font color="#FFD700">Тест желтого цвета</font>
+
 <div id="header" align="center">
 <table> 
 <tr> 
@@ -182,7 +182,9 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
       <img src="https://github.com/user-attachments/assets/6f60d6f6-86d6-4860-b08a-bf19d957aae9"  width="100%" alt="Art">
     </td>
     <td width="50%" valign="top">
-     <p align="center"><b><span style="font-size: 1.5em;"><font color="#FFD700">hii im janya</font></span></b></p>
+    <p align="center">
+  <img src="https://img.shields.io/badge/hii_im_janya-FFD700?style=for-the-badge&labelColor=FF69B4&color=FFD700" alt="hii im janya">
+</p>
       <p><em>~* forever in love *~</em></p>
       <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
       <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
