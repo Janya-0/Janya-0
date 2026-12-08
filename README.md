@@ -140,4 +140,4 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 </div>
 
 <!-- Этот пустой блок нужен, чтобы следующий текст не прилип к картинкам -->
-<div style="clear: both;"></div>
+<div style="clear: both;">
