@@ -103,9 +103,10 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     
     <!-- ЦЕНТРАЛЬНАЯ КОЛОНКА -->
     <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/851e7190-35ce-47cf-b47f-3fa640ec1283" width="100%" alt="Center Image">
-    </td>
-    
+  <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" alt="Center Image" />
+</td>
+     
+     <tr>
     <!-- ПРАВАЯ КОЛОНКА -->
     <td width="33%" align="center" valign="top">
       <b><span style="color: #FFD700;">Мои фандомы</span></b>
