@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Janya-0&color=FFD700&style=for-the-badge&label=Profile+views" alt="Profile views">
+</p>
 
 
 
