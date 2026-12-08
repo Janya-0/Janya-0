@@ -104,7 +104,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы" />
   <br><br>
   <details>
-    <summary>Нажми, чтобы посмотреть список</summary>
+    <summary>тап тап тап!!!!</summary>
     <div align="left">
 yaoi anime:
  
