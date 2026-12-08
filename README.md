@@ -94,20 +94,12 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <img src="https://github.com/user-attachments/assets/5aeb7766-b849-4a32-b418-34c712b00f21" width="35%" style="border-radius: 15px;" />
   
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/8d6ea3ee-b779-465c-9c05-a13b319e4790" width="100%" />
-      <br><br>
-      <b>literally me</b>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <b>МОИ ФАНДОМЫ</b>
-      <br><br>
-      tan tan tan!!!!
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="ССЫЛКА_НА_ЛЕВУЮ_КАРТИНКУ" width="30%" />
+  <img src="ССЫЛКА_НА_ЦЕНТРАЛЬНУЮ_КАРТИНКУ" width="30%" />
+  <img src="ССЫЛКА_НА_ПРАВУЮ_КАРТИНКУ" width="30%" />
+</p>
+
+<p align="center">
+  <b>literally me</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>МОИ ФАНДОМЫ</b>
+</p>
