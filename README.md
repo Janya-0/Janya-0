@@ -178,7 +178,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="ВАША_ССЫЛКА_НА_КАРТИНКУ.png" width="100%" alt="Art">
+      <img src="https://github.com/user-attachments/assets/6f60d6f6-86d6-4860-b08a-bf19d957aae9"  width="100%" alt="Art">
     </td>
     <td width="50%" valign="top">
       <h3>me and my bf niki!!!!</h3>
