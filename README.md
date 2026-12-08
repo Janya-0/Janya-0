@@ -200,3 +200,8 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <p align="center">
   <img src="https://img.shields.io/badge/I_don't_like_aggressive_and_very_angry_people_((sorry_i'm_not_comfortable_with_u-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="angry">
 
+<p align="center">
+  <a href="https://t.me/Oneratot"><img src="https://img.shields.io/badge/Telegram-FFB6C1?style=for-the-badge&logo=telegram&logoColor=black" alt="Telegram"></a>
+  <a href="https://www.tiktok.com/@janya_kawaii?_r=1&_t=ZS-98SWP7HWriS"><img src="https://img.shields.io/badge/TikTok-FFFACD?style=for-the-badge&logo=tiktok&logoColor=black" alt="TikTok"></a>
+  <a href="ССЫЛКА_НА_ТВИЧ"><img src="https://img.shields.io/badge/Twitch-C1FFC1?style=for-the-badge&logo=twitch&logoColor=black" alt="Twitch"></a>
+</p>
