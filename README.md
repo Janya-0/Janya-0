@@ -185,13 +185,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     <p align="center">
   <img src="https://img.shields.io/badge/hii_im_janya-FFD700?style=for-the-badge&labelColor=FF69B4&color=FFD700" alt="hii im janya">
 </p>
-      <p><em>~* forever in love *~</em></p>
-      <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
-      <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
-    </td>
-  </tr>
-</table>
-<p align="center">
+      <p align="center">
   <img src="https://img.shields.io/badge/no_dni_/_If_you_don’t_like_something_block_it-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="no dni">
 </p>
 
@@ -205,4 +199,8 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <p align="center">
   <img src="https://img.shields.io/badge/I_don't_like_aggressive_and_very_angry_people_((sorry_i'm_not_comfortable_with_u-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="angry">
-</p>
+</p>огда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
+    </td>
+  </tr>
+</table>
+
