@@ -199,8 +199,4 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <p align="center">
   <img src="https://img.shields.io/badge/I_don't_like_aggressive_and_very_angry_people_((sorry_i'm_not_comfortable_with_u-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="angry">
-</p>огда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
-    </td>
-  </tr>
-</table>
 
