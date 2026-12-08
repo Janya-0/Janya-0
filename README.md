@@ -96,34 +96,18 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <table>
   <tr>
-    <!-- ЛЕВАЯ КОЛОНКА -->
     <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/8d6ea3ee-b779-465c-9c05-a13b319e4790" width="100%" alt="Left Image" />
-      <br><br> <!-- Два переноса, чтобы текст был ровно под картинкой -->
-      <b><span style="color: #FFB6C1;">literally me</span></b>
-    </td>
-    
-    <!-- ЦЕНТРАЛЬНАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" alt="Center Image" />
-    </td>
-    
-    <!-- ПРАВАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы" />
-      
+      <img src="https://github.com/user-attachments/assets/8d6ea3ee-b779-465c-9c05-a13b319e4790" width="100%" />
       <br><br>
-      
-      <details>
-        <summary>Нажми, чтобы посмотреть список</summary>
-        <div align="left">
-          • Геншин Импакт<br>
-          • Боку но Пико<br>
-          • Тетрадь Смерти<br>
-          • Атака Титанов<br>
-          • (добавьте свои)
-        </div>
-      </details>
+      <b>literally me</b>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <b>МОИ ФАНДОМЫ</b>
+      <br><br>
+      tan tan tan!!!!
     </td>
   </tr>
 </table>
