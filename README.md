@@ -1,3 +1,4 @@
+<font color="#FFD700">Тест желтого цвета</font>
 <div id="header" align="center">
 <table> 
 <tr> 
