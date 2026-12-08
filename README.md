@@ -113,15 +113,16 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
       
       <br><br>
       
+      <!-- Спойлер -->
       <details>
         <summary>Нажми, чтобы посмотреть список</summary>
-        <p align="left">
+        <div align="left">
           • Геншин Импакт<br>
           • Боку но Пико<br>
           • Тетрадь Смерти<br>
           • Атака Титанов<br>
           • (добавьте свои)
-        </p>
+        </div>
       </details>
     </td>
   </tr>
