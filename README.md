@@ -97,22 +97,22 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <tr>
     <!-- ЛЕВАЯ КОЛОНКА -->
     <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/a2912ca1-f72a-42b5-8a90-d0dc6b03cea6" width="100%" alt="Left Image"><br>
+      <img src="https://github.com/user-attachments/assets/a2912ca1-f72a-42b5-8a90-d0dc6b03ceae" width="100%" alt="Left Image" />
+      <br>
       <b><span style="color: #FFB6C1;">literally me</span></b>
     </td>
     
     <!-- ЦЕНТРАЛЬНАЯ КОЛОНКА -->
     <td width="33%" align="center" valign="top">
-  <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" alt="Center Image" />
-</td>
-     
-     <tr>
+      <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" alt="Center Image" />
+    </td>
+    
     <!-- ПРАВАЯ КОЛОНКА -->
-  <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы">
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы" />
       
       <br><br>
       
-      <!-- СПОЙЛЕР СО СПИСКОМ -->
       <details>
         <summary>Нажми, чтобы посмотреть список</summary>
         <p align="left">
