@@ -96,7 +96,10 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <!-- ЛЕВАЯ КАРТИНКА -->
 <img src="https://github.com/user-attachments/assets/8d6ea3ee-b779-465c-9c05-a13b319e479b" align="left" width="30%" hspace="20" alt="Left Image" />
- literally me
+<img src="..." width="100%" alt="Left Image" />
+<br> <!-- ВОТ ЭТОТ ТЕГ -->
+<b><span style="color: #FFB6C1;">literally me</span></b>
+
 <!-- ЦЕНТРАЛЬНАЯ КАРТИНКА -->
 <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" align="left" width="30%" hspace="20" alt="Center Image" />
 
