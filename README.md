@@ -103,7 +103,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <details>
   <summary align="center" style="cursor: pointer; color: #FFD700; font-weight: bold;">
-    ⬇️ Нажми, чтобы посмотреть список ⬇️
+    !!!!! 
   </summary>
   <div align="center">
  yaoi anime:
