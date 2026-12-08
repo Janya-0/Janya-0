@@ -93,37 +93,27 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <!-- ВОТ ЗДЕСЬ ТВОЯ НОВАЯ КАРТИНКА -->
   <img src="https://github.com/user-attachments/assets/5aeb7766-b849-4a32-b418-34c712b00f21" width="35%" style="border-radius: 15px;" />
 
-<table>
-  <tr>
-    <!-- ЛЕВАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/a2912ca1-f72a-42b5-8a90-d0dc6b03ceae" width="100%" alt="Left Image" />
-      <br>
-      <b><span style="color: #FFB6C1;">literally me</span></b>
-    </td>
-    
-    <!-- ЦЕНТРАЛЬНАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" width="100%" alt="Center Image" />
-    </td>
-    
-    <!-- ПРАВАЯ КОЛОНКА -->
-    <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы" />
-      
-      <br><br>
-      
-      <!-- Спойлер -->
-      <details>
-        <summary>Нажми, чтобы посмотреть список</summary>
-        <div align="left">
-          • Геншин Импакт<br>
-          • Боку но Пико<br>
-          • Тетрадь Смерти<br>
-          • Атака Титанов<br>
-          • (добавьте свои)
-        </div>
-      </details>
-    </td>
-  </tr>
-</table>
+<!-- ЛЕВАЯ КАРТИНКА -->
+<img src="https://github.com/user-attachments/assets/a2912ca1-f72a-42b5-8a90-d0dc6b03ceae" align="left" width="30%" hspace="20" alt="Left Image" />
+
+<!-- ЦЕНТРАЛЬНАЯ КАРТИНКА -->
+<img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" align="left" width="30%" hspace="20" alt="Center Image" />
+
+<!-- ПРАВАЯ ЧАСТЬ -->
+<div align="right" width="30%">
+  <img src="https://img.shields.io/badge/Мои_фандомы-FFD700?style=for-the-badge&labelColor=FFFFFF&color=FFD700" alt="Мои фандомы" />
+  <br><br>
+  <details>
+    <summary>Нажми, чтобы посмотреть список</summary>
+    <div align="left">
+      • Геншин Импакт<br>
+      • Боку но Пико<br>
+      • Тетрадь Смерти<br>
+      • Атака Титанов<br>
+      • (добавьте свои)
+    </div>
+  </details>
+</div>
+
+<!-- Этот пустой блок нужен, чтобы следующий текст не прилип к картинкам -->
+<div style="clear: both;"></div>
