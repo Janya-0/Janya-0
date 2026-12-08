@@ -93,4 +93,23 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <!-- ВОТ ЗДЕСЬ ТВОЯ НОВАЯ КАРТИНКА -->
   <img src="https://github.com/user-attachments/assets/5aeb7766-b849-4a32-b418-34c712b00f21" width="35%" style="border-radius: 15px;" />
   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/215e7660-786d-45de-a2bc-245d8b4d8845" width="50%" />
+</p>
 
+<p align="center">
+  <b>МОИ ФАНДОМЫ</b>
+</p>
+
+<details>
+  <summary align="center" style="cursor: pointer; color: #FFD700; font-weight: bold;">
+    ⬇️ Нажми, чтобы посмотреть список ⬇️
+  </summary>
+  <div align="center">
+    • Геншин Импакт<br>
+    • Боку но Пико<br>
+    • Тетрадь Смерти<br>
+    • Атака Титанов<br>
+    • (добавьте свои)
+  </div>
+</details>
