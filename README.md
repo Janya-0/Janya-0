@@ -181,7 +181,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
       <img src="https://github.com/user-attachments/assets/6f60d6f6-86d6-4860-b08a-bf19d957aae9"  width="100%" alt="Art">
     </td>
     <td width="50%" valign="top">
-     <span style="color:#FFD700;">hii im janya</span>
+     <p align="center"><b><span style="font-size: 1.5em;"><font color="#FFD700">hii im janya</font></span></b></p>
       <p><em>~* forever in love *~</em></p>
       <p>я очень обожаю своего мальчика, он хорошенький бублик</p>
       <p>он никогда не поймет моей глубочайшей любви к нему я надеюсь что судьба свела нас не просто так и мы навсегда связанны красной нитью судьбы</p>
