@@ -94,7 +94,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
   <img src="https://github.com/user-attachments/assets/5aeb7766-b849-4a32-b418-34c712b00f21" width="35%" style="border-radius: 15px;" />
 
 <!-- ЛЕВАЯ КАРТИНКА -->
-<img src="https://github.com/user-attachments/assets/a2912ca1-f72a-42b5-8a90-d0dc6b03ceae" align="left" width="30%" hspace="20" alt="Left Image" />
+<img src="https://github.com/user-attachments/assets/8d6ea3ee-b779-465c-9c05-a13b319e479b" align="left" width="30%" hspace="20" alt="Left Image" />
 
 <!-- ЦЕНТРАЛЬНАЯ КАРТИНКА -->
 <img src="https://github.com/user-attachments/assets/078d493c-e802-452d-ad51-60c047004405" align="left" width="30%" hspace="20" alt="Center Image" />
