@@ -95,36 +95,3 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 </div>
 
-
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://github.com/user-attachments/assets/6f60d6f6-86d6-4860-b08a-bf19d957aae9"  width="100%" alt="Art">
-    </td>
-    <td width="50%" valign="top">
-    <p align="center">
-  <img src="https://img.shields.io/badge/hii_im_janya-FFD700?style=for-the-badge&labelColor=FF69B4&color=FFD700" alt="hii im janya">
-</p>
-      <p align="center">
-  <img src="https://img.shields.io/badge/no_dni_/_If_you_don’t_like_something_block_it-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="no dni">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/I_am_a_very_sociable_and_cheerful_person_u_will_not_get_bored_with_me!-FFFACD?style=for-the-badge&labelColor=FFFFFF&color=FFFACD" alt="sociable">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/I_have_a_suspicion_of_adhd_and_bpd_(it_doesn't_bother_me_in_any_way!).-C1FFC1?style=for-the-badge&labelColor=FFFFFF&color=C1FFC1" alt="adhd">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/I_don't_like_aggressive_and_very_angry_people_((sorry_i'm_not_comfortable_with_u-FFB6C1?style=for-the-badge&labelColor=FFFFFF&color=FFB6C1" alt="angry">
-
-<img width="735" height="490" alt="image" src="https://github.com/user-attachments/assets/d2bbe77e-3ead-47ea-abef-b85821dcc20e" />
-
-<p align="center">
-  <a href="https://t.me/Oneratot"><img src="https://img.shields.io/badge/Telegram-FFB6C1?style=for-the-badge&logo=telegram&logoColor=black" alt="Telegram"></a>
-  <a href="https://www.tiktok.com/@janya_kawaii?_r=1&_t=ZS-98SWP7HWriS"><img src="https://img.shields.io/badge/TikTok-FFFACD?style=for-the-badge&logo=tiktok&logoColor=black" alt="TikTok"></a>
-  <a href="https://www.twitch.tv/janya_kawaii"><img src="https://img.shields.io/badge/Twitch-C1FFC1?style=for-the-badge&logo=twitch&logoColor=black" alt="Twitch"></a>
-</p>
