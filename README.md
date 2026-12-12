@@ -114,3 +114,18 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 <img width="330" height="160" alt="image" src="https://github.com/user-attachments/assets/8e001c3c-155c-4795-9564-c10aabc488db" />
 я и ники и герда
+
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/7f5f4a44-3e85-4f38-ab22-053a9b9ae438" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/5e821cdf-da08-4dcb-a638-14dd53fb5706" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/c57963cc-dfe0-45cd-83dd-f92e01285f9b" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/d64f4199-c64d-4ebb-a8f5-26b48adabce2" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/b3fb9775-70b8-4119-8d82-f1d68d0ce988" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/e8d382fc-bdcb-4005-99ca-1eab1ad19634" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/72b56612-e0bc-4515-9139-a7ab2a251b17" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/912c11e7-da6c-4cef-83ee-8bb4cae4130c" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/f99b97ae-ccc4-4e24-8389-7493abb467d6" />
+
+
+
+
+
