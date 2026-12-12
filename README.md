@@ -102,16 +102,20 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 
 
+  <br>
 <img width="271" height="140" alt="image" src="https://github.com/user-attachments/assets/2514763e-3e80-4aad-99b3-273e051b640a" />
 це я и япаля
 
+  <br>
 <img width="206" height="151" alt="image" src="https://github.com/user-attachments/assets/8b03eebe-5419-4f47-8f00-50b802008669" />
 це я
 
+  <br>
 <img width="296" height="150" alt="image" src="https://github.com/user-attachments/assets/07d3b731-907e-4557-b1d2-251d6a6526a7" />
 це я и герда
 <img width="338" height="188" alt="image" src="https://github.com/user-attachments/assets/772abc78-4ec4-4db0-bc7f-60e236525f8e" />
 
+  <br>
 <img width="330" height="160" alt="image" src="https://github.com/user-attachments/assets/8e001c3c-155c-4795-9564-c10aabc488db" />
 я и ники и герда
 
