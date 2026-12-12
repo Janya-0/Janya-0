@@ -113,3 +113,5 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 <img width="338" height="188" alt="image" src="https://github.com/user-attachments/assets/772abc78-4ec4-4db0-bc7f-60e236525f8e" />
 це я папинька а герда непослушный сынок!!
 
+<img width="330" height="160" alt="image" src="https://github.com/user-attachments/assets/8e001c3c-155c-4795-9564-c10aabc488db" />
+я и ники и герда
