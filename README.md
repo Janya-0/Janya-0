@@ -116,38 +116,34 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     🖼 me and my friends (kinn)
   </a>
 </div>
-
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
+  <title>Мои странички</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background: #fff0f5;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding-top: 100px;
+      background: #fff0f5;          /* нежный розовый фон */
+      font-family: Arial;
+      text-align: center;
+      padding: 100px;
     }
     h1 {
       color: #d63384;
+      font-size: 32px;
     }
-    .link-card {
-      display: block;
-      width: 280px;
-      padding: 16px;
-      margin: 12px;
-      background: white;
-      border: 2px solid #ffb6c1;
-      border-radius: 15px;
-      color: #333;
-      text-decoration: none;
-      text-align: center;
+    a {
+      color: #8e44ad;               /* фиолетовый вместо синего */
+      text-decoration: none;        /* убрать подчёркивание */
+      display: block;               /* каждая ссылка — как блок */
+      margin: 15px 0;
+      padding: 12px 20px;
+      background: #fff;
+      border-radius: 10px;
       font-size: 18px;
     }
-    .link-card:hover {
-      background: #ffe4ec;
-      transform: scale(1.05);
+    a:hover {
+      color: #e74c3c;               /* при наведении — красный */
     }
   </style>
 </head>
@@ -155,8 +151,9 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
   <h1>🌸 Мои странички 🌸</h1>
 
-  <a href="https://github.com/Janya-0/friends-photos" class="link-card">📸 my friends photossss!!!!</a>
-  <a href="https://github.com/Janya-0/-" class="link-card">💖 me and my friends (kinn)</a>
+  <a href="https://github.com/Janya-0/friends-photos">📸 my friends photossss!!!!</a>
+  <a href="https://github.com/Janya-0/-">💖 me and my friends (kinn)</a>
 
 </body>
 </html>
+
