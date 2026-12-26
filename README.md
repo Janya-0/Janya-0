@@ -116,38 +116,47 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
     🖼 me and my friends (kinn)
   </a>
 </div>
-body {
-  font-family: 'Segoe UI', system-ui, sans-serif;
-  background: #faf7f2;
-  display: flex;
-  justify-content: center;
-  padding-top: 80px;
-}
 
-.links {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  width: 320px;
-}
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 100px;
+    }
+    h1 {
+      color: #d63384;
+    }
+    .link-card {
+      display: block;
+      width: 280px;
+      padding: 16px;
+      margin: 12px;
+      background: white;
+      border: 2px solid #ffb6c1;
+      border-radius: 15px;
+      color: #333;
+      text-decoration: none;
+      text-align: center;
+      font-size: 18px;
+    }
+    .link-card:hover {
+      background: #ffe4ec;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
 
-.link-card {
-  display: block;
-  padding: 16px 20px;
-  background: #fff;
-  border: 1px solid #e8e2d9;
-  border-radius: 14px;
-  color: #333;
-  text-decoration: none;
-  font-size: 17px;
-  transition: all 0.2s ease;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-}
+  <h1>🌸 Мои странички 🌸</h1>
 
-.link-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-  border-color: #d4c9b8;
-  color: #000;
-}
+  <a href="https://github.com/Janya-0/friends-photos" class="link-card">📸 my friends photossss!!!!</a>
+  <a href="https://github.com/Janya-0/-" class="link-card">💖 me and my friends (kinn)</a>
 
+</body>
+</html>
