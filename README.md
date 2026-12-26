@@ -104,4 +104,4 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
   <br>
 
-[Текст, который виден на странице](https://github.com/Janya-0/friends-photos)
+[my friends!!!!](https://github.com/Janya-0/friends-photos)
