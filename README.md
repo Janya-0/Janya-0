@@ -107,3 +107,13 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 [my friends photossss!!!!](https://github.com/Janya-0/friends-photos)
 
 [me and my friends (kinn)](https://github.com/Janya-0/-)
+
+<div class="links">
+  <a href="https://github.com/Janya-0/friends-photos" class="link-card">
+    📸 my friends photossss!!!!
+  </a>
+  <a href="https://github.com/Janya-0/-" class="link-card">
+    🖼 me and my friends (kinn)
+  </a>
+</div>
+
