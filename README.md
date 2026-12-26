@@ -109,7 +109,7 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 [me and my friends (kinn)](https://github.com/Janya-0/-)
 
 
-[![My friends](https://img.shields.io/badge/MY_FRIENDS_PHOTOS-открыть-ffb3c6?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Janya-0/friends-photos)
+[![My friends](https://img.shields.io/badge/MY_FRIENDS_PHOTOS-тап-ffb3c6?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Janya-0/friends-photos)
 
-[![Me and my friends](https://img.shields.io/badge/ME_AND_MY_FRIENDS-kinn-fff3a0?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Janya-0/-)
+[![Me and my friends](https://img.shields.io/badge/ME_AND_MY_FRIENDS-тап-fff3a0?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Janya-0/-)
 
