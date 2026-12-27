@@ -109,4 +109,4 @@ Alien Stage, I.O.N, The Mandela Catalogue, Angel Machine, Saihate Station, Cold 
 
 [![Me and my friends](https://img.shields.io/badge/ME_AND_MY_FRIENDS-тап-fff3a0?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Janya-0/-)
 
-<img width="756" height="354" alt="image" src="https://github.com/user-attachments/assets/8b71fe79-c92a-49ed-bedb-23599327ae28" />
+<img width="756" height="200" alt="image" src="https://github.com/user-attachments/assets/8b71fe79-c92a-49ed-bedb-23599327ae28" />
