@@ -1,7 +1,7 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="left">
 <p align="center">
- <img width="498" height="286" alt="image" src="https://github.com/user-attachments/assets/9a363b53-0481-446b-ad01-c4cfc0d954c5" />
+ <img width="198" height="86" alt="image" src="https://github.com/user-attachments/assets/9a363b53-0481-446b-ad01-c4cfc0d954c5" />
 
 ⇆ hiii!! im      
 $\color{red}{\text{жаня | janya}}$
