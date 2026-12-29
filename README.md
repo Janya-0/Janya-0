@@ -4,5 +4,6 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="350" align="left">
 
+*привет*
 $\color{red}{\text{жаня}}$
 
