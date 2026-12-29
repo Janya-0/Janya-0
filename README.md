@@ -10,3 +10,9 @@
 
 
 
+<img src="https://github.com/user-attachments/assets/14ff7ce4-e92a-4caf-b10f-cf66a6105ee9" width="350" align="left">
+
+Текст, который будет справа от картинки. Текст, текст, текст...
+Текст, текст, текст...
+
+<br clear="left">
