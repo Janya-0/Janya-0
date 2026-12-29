@@ -12,7 +12,7 @@ $\color{red}{\text{жаня | janya}}$
 $\color{orange}{\text{       it}}$
      /
 $\color{magenta}{\text{he}}$
-  <img width="64" height="68" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
+  <img width="24" height="28" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
  </p>
 
 <img src="https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif" width="200" align="right">
