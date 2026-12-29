@@ -39,7 +39,9 @@ $\color{gold}{\text{extrovert}}$
 <br>
 <br>
  <p align="center">
-<img src="https://media1.tenor.com/m/PTWq77NECqEAAAAC/honey-im-home-akira-kurusu.gif" width="180" /> <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="180" />
+<img src="https://media1.tenor.com/m/PTWq77NECqEAAAAC/honey-im-home-akira-kurusu.gif" width="180" /> 
+  <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="180" />
 </p>
  
 wipppppppp
+<img src="https://media1.tenor.com/m/1XgK_yi8MMYAAAAC/persona5-shuake.gif" width="400" />
