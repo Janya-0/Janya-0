@@ -10,6 +10,7 @@ $\color{red}{\text{жаня | janya}}$
 </p>
 <p align="center">
 ᶻ﹕→
+$\color{crimson}{\text{it}}$
  </p>
  <img width="64" height="68" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
 <img src="https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif" width="200" align="right">
