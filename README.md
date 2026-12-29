@@ -4,8 +4,9 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="350" align="left">
 
-бубубу ббуу
-<font color="#e04c4c"> бубубууб .</font>
+привет я жаня
+<font color="#e04c4c"> жаня 
+</font>
 Просто текст без цвета.
 
 <br clear="left">
