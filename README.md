@@ -11,7 +11,7 @@ $\color{red}{\text{жаня | janya}}$
 <p align="center">
 ᶻ﹕→
 $\color{orange}{\text{       it}}$
- /
+     /
 $\color{magenta}{\text{he}}$
  </p>
  <img width="64" height="68" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
