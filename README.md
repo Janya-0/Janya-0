@@ -43,5 +43,4 @@ $\color{gold}{\text{extrovert}}$
   <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="180" />
 </p>
  
-wipppppppp
-<img src="https://media1.tenor.com/m/1XgK_yi8MMYAAAAC/persona5-shuake.gif" width="400" />
+
