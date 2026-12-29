@@ -1,8 +1,7 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="left">
-<p align="center">
  <img width="198" height="46" alt="image" src="https://media1.tenor.com/m/59AgGQzxoCoAAAAC/teto-kasane.gif" />
-
+<p align="center">
 ⇆ hiii!! im      
 $\color{red}{\text{жаня | janya}}$
 
