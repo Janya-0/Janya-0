@@ -4,8 +4,8 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="350" align="left">
 
-Текст, который будет справа от картинки.
-<font color="#e04c4c">А этот кусок будет красным.</font>
+бубубу ббуу
+<font color="#e04c4c"> бубубууб .</font>
 Просто текст без цвета.
 
 <br clear="left">
