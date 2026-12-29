@@ -18,7 +18,7 @@ $\color{lime}{\text{7w6}}$
  ﹢
 $\color{cyan}{\text{сх7}}$
  </p>
- <p align="Left">
+ <p align="center">
   ·˚ ༘ ꒱
 $\color{blue}{\text{pan}}$
 sexual \
@@ -26,7 +26,7 @@ $\color{tomato}{\text{ADHD}}$
  &
 $\color{orange}{\text{BPD}}$
 </p>
-<p align="center">
+<p align="left">
 ！！！！！
 $\color{pink}{\text{15 y.o}}$
 </p>
