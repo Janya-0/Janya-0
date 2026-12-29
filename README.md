@@ -1,7 +1,7 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="left">
 <p align="center">
-hiii!! im      
+⇆ hiii!! im      
 $\color{red}{\text{жаня | janya}}$
 
 </p>
