@@ -12,6 +12,7 @@ $\color{red}{\text{жаня | janya}}$
 $\color{orange}{\text{       it}}$
      /
 $\color{magenta}{\text{he}}$
+ ENFP
   <img width="24" height="28" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
  </p>
 
