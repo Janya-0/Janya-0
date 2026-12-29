@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="left">
 
 <p align="center">
-<img width="498" height="498" alt="image" src="https://github.com/user-attachments/assets/37123494-0e7b-4202-af19-0f34d5d0f37a" />⇆ hiii!! im      
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/37123494-0e7b-4202-af19-0f34d5d0f37a" />⇆ hiii!! im      
 $\color{red}{\text{жаня | janya}}$
 
 </p>
