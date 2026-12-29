@@ -6,10 +6,3 @@
 <p align="center">
 $\color{red}{\text{жаня}}$
 </p>
-
-<img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="350" alt="марка">
-
-<p align="center">
-<b>Привет, я Жаня ✨</b><br>
-милый профиль
-</p>
