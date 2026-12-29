@@ -18,7 +18,7 @@ $\color{lime}{\text{7w6}}$
  ﹢
 $\color{cyan}{\text{сх7}}$
  </p>
- <p align="center">
+ <p align="Left">
   ·˚ ༘ ꒱
 $\color{blue}{\text{pan}}$
 sexual \
