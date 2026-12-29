@@ -35,6 +35,9 @@ $\color{gold}{\text{extrovert}}$
 </p>
 <img src="https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif" width="200" align="right">
 <br>
+<br>
+<br>
+<br>
 <p align="left">
 <img src="https://media1.tenor.com/m/AEbjUo-1uzUAAAAC/spoonsonata-by-spoonsonata.gif" width="200" align="right">
  </p>
