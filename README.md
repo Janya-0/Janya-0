@@ -27,7 +27,7 @@ $\color{tomato}{\text{ADHD}}$
 $\color{orange}{\text{BPD}}$
 </p>
 <p align="center">
-！
+！！！！！
 </p>
 <img src="https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif" width="200" align="right">
 <img width="935" height="517" alt="image" src="https://github.com/user-attachments/assets/91a5805a-d2a7-4778-8d37-8a44d3d68edc" />
