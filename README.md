@@ -6,7 +6,7 @@ $\color{pink}{\text{⇆}}$
  hiii!! im     
 $\color{red}{\text{жаня | janya}}$
 ✶ ᶻz .ᐟ
-ᶻ﹕→
+ᶻ﹕→     
 </p>
 <p align="center">
 ᶻ﹕→
