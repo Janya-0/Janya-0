@@ -1,7 +1,8 @@
 
 <img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="left">
 <p align="center">
-<img width="190" height="70" alt="image" src="https://github.com/user-attachments/assets/ac7fb205-c832-40d4-9628-a03c21009d1f" />
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/7956d369-d786-4a10-ba8d-61d6ad5808c8" />
+
 $\color{red}{\text{жаня}}$
 
 </p>
