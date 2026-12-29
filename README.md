@@ -8,7 +8,6 @@ $\color{red}{\text{жаня | janya}}$
 
 </p>
  <img width="64" height="68" alt="image" src="https://github.com/user-attachments/assets/88d258ec-f345-4cef-b837-cfa5b9660b81" />
-https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif
 <img src="https://media.tenor.com/uTlyMLaI7BwAAAAi/tillivan-till-alien-stage.gif" width="100" align="right">
 <img width="935" height="517" alt="image" src="https://github.com/user-attachments/assets/91a5805a-d2a7-4778-8d37-8a44d3d68edc" />
 
