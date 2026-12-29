@@ -39,7 +39,6 @@ $\color{gold}{\text{extrovert}}$
 <br>
 <br>
 <img src="https://media1.tenor.com/m/AEbjUo-1uzUAAAAC/spoonsonata-by-spoonsonata.gif" width="200" />
- 
 <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="200" />
 
  
