@@ -42,6 +42,7 @@ $\color{gold}{\text{extrovert}}$
 <img src="https://media1.tenor.com/m/sJ2STToKvTIAAAAd/shuake-akeshu.gif" width="180" /> 
   <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="180" />
 </p>
+<p align="left">
 - I’m a cute
 $\color{blue}{\text{deredere}}$
-
+</p>
