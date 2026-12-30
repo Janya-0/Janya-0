@@ -44,7 +44,7 @@ $\color{gold}{\text{extrovert}}$
 </p>
 <p align="right">
  <img width="50" height="34" alt="image" src="https://github.com/user-attachments/assets/606a788b-e93a-4728-99ef-b590af762f65" />
-- i’m a cute
+──★ ˙🍓 ̟ !! i’m a cute
 $\color{red}{\text{deredere}}$
  ‹𝟹
 </p>
