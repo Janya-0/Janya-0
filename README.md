@@ -44,5 +44,5 @@ $\color{gold}{\text{extrovert}}$
 </p>
 <p align="left">
 - I’m a cute
-$\color{grean}{\text{deredere}}$
+$\color{red}{\text{deredere}}$
 </p>
