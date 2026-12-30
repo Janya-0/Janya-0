@@ -43,7 +43,8 @@ $\color{gold}{\text{extrovert}}$
   <img src="https://media1.tenor.com/m/54FQwmm3cYkAAAAC/shuake-spoonsonata.gif" width="180" />
 </p>
 <p align="right">
-- I’m a cute
+ <img width="50" height="34" alt="image" src="https://github.com/user-attachments/assets/606a788b-e93a-4728-99ef-b590af762f65" />
+- i’m a cute
 $\color{red}{\text{deredere}}$
  ‹𝟹
 </p>
