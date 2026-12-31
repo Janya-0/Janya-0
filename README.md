@@ -51,5 +51,3 @@ $\color{red}{\text{deredere}}$
 
 
 
-
-<img width="1152" height="2048" alt="image" src="https://github.com/user-attachments/assets/e49684de-f0b0-4e05-a0c0-6a10557504a8" />
