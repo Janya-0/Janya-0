@@ -1,5 +1,5 @@
 
-<img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="right">
+
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/37123494-0e7b-4202-af19-0f34d5d0f37a" align="right"  />
 <p align="center">
 $\color{pink}{\text{⇆}}$
