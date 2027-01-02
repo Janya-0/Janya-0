@@ -58,4 +58,5 @@ $\color{red}{\text{deredere}}$
  <img src="https://github.com/user-attachments/assets/6723c1d7-697d-4191-92ee-68557c3afafa" width="100" align="right">
 <p align="right">
  $\color{pink}{\text{DNI}}$
-base + softies + under 12 y.o
+ $\color{blue}{\text{base + softies + under 12 y.o}}$
+
