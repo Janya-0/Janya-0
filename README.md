@@ -54,7 +54,7 @@ $\color{red}{\text{deredere}}$
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F73B9C&background=6D7DFF00&width=435&lines=I+love+Oliver+and+Kazehiki" alt="Typing SVG" /></a>
 <img width="335" height="238" alt="image" src="https://github.com/user-attachments/assets/a1e18fd8-9332-4c14-91ba-8c6551cf1f61" />
 
- IM problematic lMAO 
+ IM problematic lMAO <img src="https://github.com/user-attachments/assets/d6f5e0a5-7f3e-4e89-97b5-452c8e9ec720" width="50" align="left">
  <img src="https://github.com/user-attachments/assets/6723c1d7-697d-4191-92ee-68557c3afafa" width="100" align="right">
 <p align="right">
  $\color{pink}{\text{DNI}}$
