@@ -55,4 +55,4 @@ $\color{red}{\text{deredere}}$
 <img width="335" height="238" alt="image" src="https://github.com/user-attachments/assets/a1e18fd8-9332-4c14-91ba-8c6551cf1f61" />
 
  IM problematic + strange lMAO 
- <img src="https://github.com/user-attachments/assets/6723c1d7-697d-4191-92ee-68557c3afafa" width="50" align="right">
+ <img src="https://github.com/user-attachments/assets/6723c1d7-697d-4191-92ee-68557c3afafa" width="100" align="right">
