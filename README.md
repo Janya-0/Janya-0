@@ -49,5 +49,5 @@ $\color{red}{\text{deredere}}$
  ‹𝟹
 </p>
 
-<img src="https://github.com/user-attachments/assets/2064776d-8250-4324-bc6e-2b8550052574" width="450" align="right">
+<img src="https://i.pinimg.com/736x/87/15/6f/87156f3ecf085dcc412ffdfdb5019909.jpg" width="450" align="left">
 
