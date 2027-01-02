@@ -59,4 +59,5 @@ $\color{red}{\text{deredere}}$
 <p align="right">
  $\color{pink}{\text{DNI}}$
  $\color{blue}{\text{base + softies + under 12 y.o}}$
- <img src="https://i.pinimg.com/originals/17/59/84/17598472d174661fa402deb22aa233f3.gif" width="50" align="center">
+ 
+ <img src="https://i.pinimg.com/originals/17/59/84/17598472d174661fa402deb22aa233f3.gif" width="80" align="center">
