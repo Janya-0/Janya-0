@@ -54,4 +54,4 @@ $\color{red}{\text{deredere}}$
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F73B9C&background=6D7DFF00&width=435&lines=I+love+Oliver+and+Kazehiki" alt="Typing SVG" /></a>
 <img width="335" height="238" alt="image" src="https://github.com/user-attachments/assets/a1e18fd8-9332-4c14-91ba-8c6551cf1f61" />
 
-- I’m problematic + strange
+ II problematic + strange lMAO 
