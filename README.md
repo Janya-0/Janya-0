@@ -53,5 +53,5 @@ $\color{red}{\text{deredere}}$
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F73B9C&background=6D7DFF00&width=435&lines=I+love+Oliver+and+Kazahiki" alt="Typing SVG" /></a> 
 <img width="74" height="78" alt="image" src="https://github.com/user-attachments/assets/271ee2fc-002b-4953-9cb4-616c6707e915" />
-<img width="735" height="638" alt="image" src="https://github.com/user-attachments/assets/a1e18fd8-9332-4c14-91ba-8c6551cf1f61" />
+<img width="435" height="338" alt="image" src="https://github.com/user-attachments/assets/a1e18fd8-9332-4c14-91ba-8c6551cf1f61" />
 
