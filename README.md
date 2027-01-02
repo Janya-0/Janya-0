@@ -50,4 +50,4 @@ $\color{red}{\text{deredere}}$
 </p>
 
 <img src="https://i.pinimg.com/736x/87/15/6f/87156f3ecf085dcc412ffdfdb5019909.jpg" width="450" align="left">
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F73B9C&background=6D7DFF00&width=435&lines=I+love+Oliver+and+Kazahiki" alt="Typing SVG" /></a>
